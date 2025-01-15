@@ -26,6 +26,7 @@ The Variants are:
 ## BasicPBR* Variants
 The Basic variants should be setup using Black and White Maps for each physical property.
 The logic uses a Specular Shader. The textures are converted into a specular smoothness map.
+The "Specular Corrective" input is used to reduce the overreflection due to the texture conversion.
 
 ## PackedPBR* Variants
 Works the same as the BasicPBR variant. But it only uses one packed Texture as PBR Data.
