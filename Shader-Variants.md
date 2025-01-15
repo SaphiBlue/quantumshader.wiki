@@ -48,7 +48,7 @@ The Shader uses the same setup as the Unity Standard Specular shader.
 The Specular textures uses a "Specular Map" as input.
 This "Specular Map" can be used as Color-Filter for the reflection. It is a sRGB image with the Alpha-Channel used as smoothness
 
-### #  `*Cutout*` and `*Transparent*` Variants
+#  `*Cutout*` and `*Transparent*` Variants
 The transparency is handled by a Black and White Texture "AlphaMap"
 ## Cutoff
 ![Cutoff](https://github.com/user-attachments/assets/a2f2659b-495f-4bc7-a9c3-10d09e644a61)
